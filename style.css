@@ -276,8 +276,8 @@ img { max-width: 100%; display: block; }
 .shot.has-img { background: #2B3A2F; }            /* 사진이 있으면 */
 .shot.has-img .shot-empty { display: none; }     /* 안내 글자·점선 숨김 */
 .shot-empty {
-  position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 20px;
-  font-size: 14px; color: var(--sub); border: 2px dashed var(--green-line); border-bottom: 0; border-radius: 10px 10px 0 0;
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 4px;
+  text-align: center; padding: 20px; font-size: 14px; color: var(--sub); border: 2px dashed var(--green-line); border-bottom: 0; border-radius: 10px 10px 0 0;
 }
 .shot-empty b { color: var(--green-dark); }
 
