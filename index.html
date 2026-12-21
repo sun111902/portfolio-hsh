@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HSH | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== 상단 메뉴 (초록 바) ===================== -->
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a href="#home" class="logo">HSH</a>
+
+      <!-- 휴대폰 화면에서만 보이는 메뉴 버튼 (≡) -->
+      <button class="menu-btn" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu" aria-label="메인 메뉴">
+        <a href="#home" class="on">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== 1. Home ===================== -->
+    <section id="home" class="hero">
+      <div class="wrap">
+        <h1>기획부터 구현까지<br /><span>끝까지 완성하는</span> 기획자입니다</h1>
+        <p class="lead">
+          사용자의 자리에서 불편을 내다보는 공감력으로 시작하고,<br class="pc-br" />
+          아이디어를 화면으로 완성하는 실행력으로 마무리합니다.
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn primary">프로젝트 보기 →</a>
+        </div>
+        <ul class="keywords">
+          <li>#공감력</li>
+          <li>#실행력</li>
+          <li>#전달력</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== 2. About Me ===================== -->
+    <section id="about" class="about">
+      <div class="wrap">
+
+        <!-- 위쪽 : 왼쪽 동그란 캐릭터 + 오른쪽 제목·소개 -->
+        <div class="about-top">
+          <!-- ★ 캐릭터 이미지 자리 ★ images 폴더에 character 이름의 사진(jpeg·jpg·png)을 넣으면 나타나요 -->
+          <div class="about-photo">
+            <span class="photo-empty">캐릭터 이미지</span>
+            <img data-img="character" alt="HSH 캐릭터" />
+          </div>
+          <div class="about-intro">
+            <p class="kicker">02 · ABOUT ME</p>
+            <h2>맡은 일은 <span>끝까지</span><br />해내겠습니다</h2>
+            <p>
+              처음 다뤄 보는 도구나 낯선 구조를 만나도 쉽게 멈추지 않았습니다.
+              잘 만든 사례를 하나씩 살펴보며 기준을 세웠고, 막히는 부분은 정리해서 바로 물었습니다.
+              그렇게 전체 흐름을 한 장에 그려 보며 맡은 부분을 끝까지 완성해 왔습니다.
+            </p>
+            <p>
+              팀 프로젝트에서는 제가 맡은 기능이 동료들의 작업과 자연스럽게 이어지도록 맞춰 나갔습니다.
+              최종 발표를 맡았을 때는 팀이 함께 공들인 결과가 잘 전해지도록 마지막까지 정성을 다했습니다.
+            </p>
+          </div>
+        </div>
+
+        <!-- 아래쪽 : 왼쪽 큰 문장 + 오른쪽 강점 카드 4개 -->
+        <div class="about-bottom">
+          <div class="about-side">
+            <p class="kicker">HOW I WORK</p>
+            <h3>낯선 일도<br />구조부터 파악해<br />완성까지 이어 갑니다</h3>
+          </div>
+          <div class="work-grid">
+            <article class="work-card">
+              <h4><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.2C1 8.2 3.3 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.7 0 6 3.7 4.5 7.3C19.5 16.4 12 21 12 21z"/></svg>공감력</h4>
+              <p>고객이 지나치기 쉬운 작은 번거로움을 먼저 알아차리고, 가장 먼저 닿아야 할 내용이 앞에 오도록 순서를 잡습니다.</p>
+            </article>
+            <article class="work-card">
+              <h4><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg>실행력</h4>
+              <p>떠올린 아이디어를 피그마 설계와 웹 화면으로 옮겨, 실제로 동작하는 결과물까지 끝까지 만들어 냅니다.</p>
+            </article>
+            <article class="work-card">
+              <h4><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9h8M8 12h5"/></svg>전달력</h4>
+              <p>숫자와 전문 용어로 가득한 내용도 받는 사람의 눈높이에 맞춰 순서와 표현을 바꿔 쉽게 전합니다.</p>
+            </article>
+            <article class="work-card">
+              <h4><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 17.5h7M17.5 14v7"/></svg>구조 파악</h4>
+              <p>낯선 도구도 전체 흐름을 한 장에 그려 보고, 막히는 부분은 정리해서 바로 물어 시행착오를 줄입니다.</p>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ===================== 3. Skills ===================== -->
+    <!-- [수정] 할 수 있는 일·도구는 <span class="pill">…</span> 하나씩 추가·삭제하면 됩니다 -->
+    <section id="skills" class="skills">
+      <div class="wrap">
+        <div class="skills-head">
+          <p class="kicker">03 · SKILLS</p>
+          <h2>생각을 화면으로,<br />화면을 <span>결과로</span> 만듭니다.</h2>
+        </div>
+        <div class="skill-table">
+          <div class="skill-row">
+            <span class="skill-no">01</span>
+            <div class="skill-name"><h3>Planning <small>기획 · 마케팅</small></h3><p>고객이 멈추는 곳을 찾고 메시지로 이어 줍니다</p></div>
+            <div class="skill-pills">
+              <div class="pill-line"><small>할 수 있는 일</small><div class="pills"><span class="pill">고객 · 사용자 흐름 분석</span><span class="pill">콘텐츠 · 홍보 문구 기획</span><span class="pill">발표 자료 구성</span></div></div>
+              <div class="pill-line"><small>사용 도구</small><div class="pills"><span class="pill tool">PowerPoint</span></div></div>
+            </div>
+          </div>
+          <div class="skill-row">
+            <span class="skill-no">02</span>
+            <div class="skill-name"><h3>Design <small>화면 설계</small></h3><p>보는 순서를 생각하며 화면을 그립니다</p></div>
+            <div class="skill-pills">
+              <div class="pill-line"><small>할 수 있는 일</small><div class="pills"><span class="pill">화면 설계</span><span class="pill">화면 구역 나누기</span><span class="pill">지도 · 대시보드 디자인</span></div></div>
+              <div class="pill-line"><small>사용 도구</small><div class="pills"><span class="pill tool">Figma</span></div></div>
+            </div>
+          </div>
+          <div class="skill-row">
+            <span class="skill-no">03</span>
+            <div class="skill-name"><h3>Build <small>웹 개발</small></h3><p>설계한 화면을 실제로 동작하게 만듭니다</p></div>
+            <div class="skill-pills">
+              <div class="pill-line"><small>할 수 있는 일</small><div class="pills"><span class="pill">화면 구현</span><span class="pill">기능 구현</span><span class="pill">데이터 저장 · 연결</span></div></div>
+              <div class="pill-line"><small>사용 도구</small><div class="pills"><span class="pill tool">HTML</span><span class="pill tool">CSS</span><span class="pill tool">JavaScript</span><span class="pill tool">React</span><span class="pill tool">Vite</span><span class="pill tool">Tailwind CSS</span><span class="pill tool">Flask</span><span class="pill tool">FastAPI</span><span class="pill tool">SQLAlchemy</span><span class="pill tool">SQLite</span></div></div>
+            </div>
+          </div>
+          <div class="skill-row">
+            <span class="skill-no">04</span>
+            <div class="skill-name"><h3>Data · AI <small>분석 · 활용</small></h3><p>데이터와 AI로 근거를 찾고 빠르게 실행합니다</p></div>
+            <div class="skill-pills">
+              <div class="pill-line"><small>할 수 있는 일</small><div class="pills"><span class="pill">분석 결과 화면 만들기</span><span class="pill">머신러닝 · 딥러닝 이해</span><span class="pill">챗봇 연결</span><span class="pill">생성형 AI 활용</span></div></div>
+              <div class="pill-line"><small>사용 도구</small><div class="pills"><span class="pill tool">Streamlit</span><span class="pill tool">OpenAI API</span><span class="pill tool">Gemini</span><span class="pill tool">Claude</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== 4. Projects ===================== -->
+    <section id="projects" class="projects">
+      <div class="wrap">
+        <div class="projects-head">
+          <p class="kicker">04 · PROJECTS</p>
+          <h2>직접 만들고 <span>끝까지</span> 완성한 프로젝트</h2>
+          <p>AI+X 과정에서 기획부터 구현, 발표까지 함께한 네 가지 프로젝트입니다.</p>
+        </div>
+        <div class="project-grid">
+          <!-- ▼▼▼ 프로젝트 01 ▼▼▼ -->
+          <article class="project-card">
+            <div class="browser">
+              <div class="browser-bar">
+                <i></i><i></i><i></i>
+                <!-- ★ 배포 주소 (화면에 보이는 글자) -->
+                <span class="url">🔗 sun111902.github.io/bookstore_2608</span>
+              </div>
+              <div class="shot">
+                <!-- ★ 캡처 사진 : images 폴더에 project1.jpeg 를 넣으면 나타나요 (jpg·png도 됩니다) -->
+                <span class="shot-empty">📷 images 폴더에 <b>project1.jpeg</b> 를 넣어 주세요</span>
+                <img data-img="project1" alt="북코아 인터넷 서점 화면" />
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-no">PROJECT 01 · 프론트엔드</p>
+              <h3>북코아 인터넷 서점</h3>
+              <p class="project-desc">헤더·검색·카테고리·도서 진열 화면을 구현한 인터넷 서점</p>
+              <p class="project-role"><b>내 역할</b>개인 프로젝트 · 피그마 설계와 화면 구현</p>
+              <div class="project-chips"><span>HTML</span><span>CSS</span></div>
+              <div class="project-links">
+                <!-- ★ href="#" 의 # 자리에 주소를 넣으세요 (서비스 보기 = 배포 주소, GitHub = 깃허브 주소) -->
+                <a href="https://sun111902.github.io/bookstore_2608/" target="_blank" class="btn-link main">서비스 보기 ↗</a>
+                <a href="https://github.com/sun111902/bookstore_2608" target="_blank" class="btn-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ▼▼▼ 프로젝트 02 ▼▼▼ -->
+          <article class="project-card">
+            <div class="browser">
+              <div class="browser-bar">
+                <i></i><i></i><i></i>
+                <!-- ★ 배포 주소 (화면에 보이는 글자) -->
+                <span class="url">🔗 movie-project-1-0.onrender.com</span>
+              </div>
+              <div class="shot">
+                <!-- ★ 캡처 사진 : images 폴더에 project2.jpeg 를 넣으면 나타나요 (jpg·png도 됩니다) -->
+                <span class="shot-empty">📷 images 폴더에 <b>project2.jpeg</b> 를 넣어 주세요</span>
+                <img data-img="project2" alt="영화 예매 서비스 화면" />
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-no">PROJECT 02 · 백엔드 + 프론트엔드</p>
+              <h3>영화 예매 서비스</h3>
+              <p class="project-desc">상영 조회부터 좌석 선택·예매까지 이어지는 웹서비스</p>
+              <p class="project-role"><b>내 역할</b>팀 프로젝트 · 고객 문의 목록 기능</p>
+              <div class="project-chips"><span>Flask</span><span>HTML/CSS/JS</span></div>
+              <div class="project-links">
+                <!-- ★ href="#" 의 # 자리에 주소를 넣으세요 (서비스 보기 = 배포 주소, GitHub = 깃허브 주소) -->
+                <a href="https://movie-project-1-0.onrender.com/" target="_blank" class="btn-link main">서비스 보기 ↗</a>
+                <a href="https://github.com/sun111902/movie" target="_blank" class="btn-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ▼▼▼ 프로젝트 03 ▼▼▼ -->
+          <article class="project-card">
+            <div class="browser">
+              <div class="browser-bar">
+                <i></i><i></i><i></i>
+                <!-- ★ 배포 주소 (화면에 보이는 글자) -->
+                <span class="url">🔗 ringring.streamlit.app</span>
+              </div>
+              <div class="shot">
+                <!-- ★ 캡처 사진 : images 폴더에 project3.jpeg 를 넣으면 나타나요 (jpg·png도 됩니다) -->
+                <span class="shot-empty">📷 images 폴더에 <b>project3.jpeg</b> 를 넣어 주세요</span>
+                <img data-img="project3" alt="따릉이 수요 예측 분석 화면" />
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-no">PROJECT 03 · 인공지능 + 서빙</p>
+              <h3>따릉이 수요 예측 분석</h3>
+              <p class="project-desc">머신러닝·딥러닝 수요 예측 결과를 Streamlit으로 보여 준 분석 프로젝트</p>
+              <p class="project-role"><b>내 역할</b>팀 프로젝트 · 대여소 지도 초기 디자인 · PDF 자료 · 최종 발표</p>
+              <div class="project-chips"><span>Machine Learning</span><span>Deep Learning</span><span>Streamlit</span></div>
+              <div class="project-links">
+                <!-- ★ href="#" 의 # 자리에 주소를 넣으세요 (서비스 보기 = 배포 주소, GitHub = 깃허브 주소) -->
+                <a href="https://ringring.streamlit.app/" target="_blank" class="btn-link main">서비스 보기 ↗</a>
+                <a href="https://github.com/sun111902ringring/ringring" target="_blank" class="btn-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ▼▼▼ 프로젝트 04 ▼▼▼ -->
+          <article class="project-card">
+            <div class="browser">
+              <div class="browser-bar">
+                <i></i><i></i><i></i>
+                <!-- ★ 배포 주소 (화면에 보이는 글자) -->
+                <span class="url">🔗 배포 준비 중</span>
+              </div>
+              <div class="shot">
+                <!-- ★ 캡처 사진 : images 폴더에 project4.jpeg 를 넣으면 나타나요 (jpg·png도 됩니다) -->
+                <span class="shot-empty">📷 images 폴더에 <b>project4.jpeg</b> 를 넣어 주세요</span>
+                <img data-img="project4" alt="AI APP 통합 서비스 화면" />
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-no">PROJECT 04 · 프론트엔드 + 백엔드 + 생성형 AI</p>
+              <h3>AI APP 통합 서비스</h3>
+              <p class="project-desc">여러 AI 앱을 한곳에서 쓸 수 있게 모은 통합 서비스</p>
+              <p class="project-role"><b>내 역할</b>팀 프로젝트 · 통합 서비스 속 AI 앱 여러 개 기획 · 구현</p>
+              <div class="project-chips"><span>React</span><span>Vite</span><span>Tailwind CSS</span><span>React Router</span><span>Axios</span><span>FastAPI</span><span>SQLAlchemy</span><span>SQLite</span><span>OpenAI API</span></div>
+              <div class="project-links">
+                <!-- ★ 배포하면 아래 span 줄을 <a href="배포주소" target="_blank" class="btn-link main">서비스 보기 ↗</a> 로 바꾸세요 -->
+                <span class="btn-link off">배포 준비 중</span>
+                <a href="https://github.com/sun111902/next" target="_blank" class="btn-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== 5. Contact ===================== -->
+    <section id="contact" class="contact2">
+      <div class="wrap">
+        <div class="c2-top">
+          <div>
+            <p class="kicker">05 · CONTACT</p>
+            <h2>함께 일할 준비가 된<br />기획자입니다.</h2>
+          </div>
+          <!-- 캐릭터 : images 폴더의 character 이미지 -->
+          <div class="c2-avatar"><img data-img="character" alt="HSH 캐릭터" /></div>
+        </div>
+        <div class="c2-row">
+          <button class="c2-item" type="button" id="copyBtn">
+            <small>EMAIL <em id="copyMsg">클릭하면 복사돼요</em></small>
+            <b id="mailText">gkdid0907@naver.com</b>
+            <span class="c2-ic">⧉</span>
+          </button>
+          <a class="c2-item" href="https://github.com/sun111902" target="_blank">
+            <small>GITHUB</small>
+            <b>github.com/sun111902</b>
+            <span class="c2-ic">↗</span>
+          </a>
+        </div>
+        <div class="c2-foot"><span>© 2026 HSH</span><a href="#home">BACK TO TOP ↑</a></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 메뉴 동작 코드 (건드리지 않아도 됩니다) -->
+  <script>
+    // 1) 휴대폰에서 ≡ 버튼을 누르면 메뉴가 열리고 닫혀요
+    const nav = document.querySelector(".nav");
+    document.querySelector(".menu-btn").addEventListener("click", () => nav.classList.toggle("open"));
+    document.querySelectorAll(".menu a").forEach((a) => a.addEventListener("click", () => nav.classList.remove("open")));
+
+    // 2) 지금 보고 있는 화면의 메뉴에 흰색 표시가 따라가요
+    const links = document.querySelectorAll(".menu a");
+    function markMenu() {
+      const sections = [...document.querySelectorAll("main section[id]")];
+      let current = sections[0];
+      sections.forEach((s) => { if (s.getBoundingClientRect().top <= 120) current = s; });
+      if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) current = sections[sections.length - 1];
+      links.forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + current.id));
+    }
+    window.addEventListener("scroll", markMenu);
+    markMenu();
+    // 3) 사진 불러오기 : images 폴더에서 jpeg → jpg → png 순서로 찾아요 (확장자를 몰라도 돼요)
+    document.querySelectorAll("img[data-img]").forEach((img) => {
+      const exts = ["jpeg", "jpg", "png", "JPEG", "JPG", "PNG"];
+      let i = 0;
+      const tryNext = () => {
+        if (i >= exts.length) { img.style.display = "none"; return; }   // 못 찾으면 안내 글자가 보여요
+        img.src = "images/" + img.dataset.img + "." + exts[i++];
+      };
+      img.onerror = tryNext;
+      // 프로젝트 사진이면, 같은 사진을 뒤에 흐리게 깔아 여백을 채워요
+      img.onload = () => {
+        const box = img.closest(".shot");
+        if (box) { box.style.setProperty("--shot-bg", 'url("' + img.src + '")'); box.classList.add("has-img"); }
+      };
+      tryNext();
+    });
+    // 4) 이메일 칸을 누르면 주소가 복사되고 '복사됨 ✓' 이 잠깐 보여요
+    const copyBtn = document.getElementById("copyBtn");
+    if (copyBtn) {
+      copyBtn.addEventListener("click", () => {
+        const mail = document.getElementById("mailText").textContent;
+        const msg = document.getElementById("copyMsg");
+        const done = () => { msg.textContent = "복사됨 ✓"; msg.classList.add("done");
+          setTimeout(() => { msg.textContent = "클릭하면 복사돼요"; msg.classList.remove("done"); }, 1800); };
+        if (navigator.clipboard) { navigator.clipboard.writeText(mail).then(done).catch(done); }
+        else { const t = document.createElement("textarea"); t.value = mail; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); done(); }
+      });
+    }
+  </script>
+</body>
+</html>
