@@ -40,26 +40,30 @@
 
 > AI+X 과정에서 진행한 프로젝트입니다.
 
-### 1. 📚 북코아 온라인 서점
+### 1. 📚 북코아 인터넷 서점
 - **구분** : 개인 프로젝트 · Frontend
 - **내용** : Figma로 화면을 설계하고 HTML/CSS로 페이지를 구현했습니다.
 - **기술** : Figma, HTML, CSS
+- **링크** : [🌐 사이트 보기](https://sun111902.github.io/bookstore_2608/) · [💻 GitHub](https://github.com/sun111902/bookstore_2608)
 
 ### 2. 🎬 영화 예매 서비스
 - **구분** : 팀 프로젝트 · Backend + Frontend
 - **내용** : Flask 기반 영화 예매 서비스로, 고객 문의 목록 기능을 담당했습니다.
 - **기술** : Flask, HTML, CSS, JavaScript
+- **링크** : [🌐 사이트 보기](https://movie-project-1-0.onrender.com/) · [💻 GitHub](https://github.com/sun111902/movie)
 
-### 3. 🚲 공유 자전거 수요 예측
+### 3. 🚲 따릉이 수요 예측 분석
 - **구분** : 팀 프로젝트 · AI + 서비스화
-- **내용** : 머신러닝 · 딥러닝으로 수요를 예측하고 Streamlit으로 결과를 보여주는 서비스입니다.
+- **내용** : 머신러닝 · 딥러닝으로 따릉이 수요를 예측하고 Streamlit으로 결과를 보여주는 서비스입니다.
 - **담당** : 초기 대여소 지도 디자인, PDF 자료 제작, 최종 발표
 - **기술** : Python, Streamlit, Machine Learning, Deep Learning
+- **링크** : [🌐 사이트 보기](https://ringring.streamlit.app/) · [💻 GitHub](https://github.com/sun111902ringring/ringring)
 
 ### 4. 🤖 AI APP 통합 서비스
 - **구분** : 팀 프로젝트 · Frontend + Backend + 생성형 AI
-- **내용** : 여러 AI 앱을 하나의 서비스로 기획하고 구현했습니다. *(배포 준비 중)*
+- **내용** : 여러 AI 앱을 하나의 서비스로 기획하고 구현했습니다.
 - **기술** : React, Vite, Tailwind CSS, FastAPI, SQLite, OpenAI API
+- **링크** : 🚧 배포 준비 중 · [💻 GitHub](https://github.com/sun111902/next)
 
 <br>
 
