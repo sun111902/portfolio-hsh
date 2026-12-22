@@ -327,10 +327,11 @@
     // 3) 사진 불러오기 : images 폴더에서 jpeg → jpg → png 순서로 찾아요 (확장자를 몰라도 돼요)
     document.querySelectorAll("img[data-img]").forEach((img) => {
       const exts = ["jpeg", "jpg", "png", "JPEG", "JPG", "PNG"];
+      const cacheKey = Date.now();
       let i = 0;
       const tryNext = () => {
         if (i >= exts.length) { img.style.display = "none"; return; }   // 못 찾으면 안내 글자가 보여요
-        img.src = "images/" + img.dataset.img + "." + exts[i++];
+        img.src = "images/" + img.dataset.img + "." + exts[i++] + "?v=" + cacheKey;
       };
       img.onerror = tryNext;
       // 프로젝트 사진이면, 같은 사진을 뒤에 흐리게 깔아 여백을 채워요
