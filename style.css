@@ -314,14 +314,9 @@ img { max-width: 100%; display: block; }
 .contact2 { background: var(--green-dark); color: #fff; padding: 150px 0 40px; }
 .contact2 .kicker { color: #CFE3D3; }
 
-/* 큰 문장 + 오른쪽 캐릭터 */
-.c2-top { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 40px; margin-bottom: 90px; }
-.contact2 h2 { font-size: clamp(40px, 7vw, 96px); font-weight: 500; letter-spacing: -3px; line-height: 1.12; margin-top: 40px; }
-.c2-avatar {
-  width: 250px; height: 250px; border-radius: 50%; overflow: hidden;
-  background: #fff; border: 4px solid #CFE3D3; box-shadow: 0 20px 40px rgba(0, 0, 0, .22);
-}
-.c2-avatar img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+/* 가운데 정렬된 연락 문구 */
+.c2-top { display: flex; justify-content: center; text-align: center; margin-bottom: 90px; }
+.contact2 h2 { font-size: clamp(40px, 7vw, 96px); font-weight: 500; letter-spacing: -3px; line-height: 1.12; }
 
 /* EMAIL · GITHUB 두 칸 */
 .c2-row { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid rgba(255, 255, 255, .28); border-bottom: 1px solid rgba(255, 255, 255, .28); }
@@ -345,9 +340,7 @@ img { max-width: 100%; display: block; }
 
 @media (max-width: 900px) {
   .contact2 { padding: 100px 0 30px; }
-  .c2-top { grid-template-columns: 1fr; gap: 0; margin-bottom: 56px; }
-  .c2-avatar { order: -1; width: 130px; height: 130px; margin-bottom: 30px; }
-  .contact2 h2 { margin-top: 24px; }
+  .c2-top { margin-bottom: 56px; }
   .c2-row { grid-template-columns: 1fr; }
   .c2-item + .c2-item { border-left: 0; border-top: 1px solid rgba(255, 255, 255, .28); padding-left: 0; }
 }
